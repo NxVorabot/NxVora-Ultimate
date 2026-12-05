@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Mirza Bot
+# 🚀 NxVora Ultimate
 
 ### A Telegram bot for selling VPN services, with fully automated config creation.
 
